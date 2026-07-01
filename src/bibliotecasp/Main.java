@@ -28,7 +28,7 @@ public class Main {
             opcion = teclado.nextInt();
             teclado.nextLine();
             
-            switch(opcion){
+            switch(opcion){ 
                 case 1:
                     System.out.println("Codigo: ");
                     String codigo = teclado.nextLine();
